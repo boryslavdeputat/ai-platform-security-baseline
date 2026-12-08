@@ -1,0 +1,1 @@
+{"audit_logging":true,"auth_required":true,"data_retention_days":30,"human_approval_high_risk":true,"max_cost_per_request_usd":0.5,"monthly_budget_usd":500,"name":"hardened-demo-service","output_guardrails":true,"pii_redaction":true,"prompt_injection_filter":true,"rate_limiting":true,"role_based_access":true,"tool_sandboxing":true}

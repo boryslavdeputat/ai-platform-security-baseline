@@ -1,0 +1,1 @@
+{"audit_logging":false,"auth_required":false,"data_retention_days":365,"human_approval_high_risk":false,"max_cost_per_request_usd":null,"monthly_budget_usd":null,"name":"insecure-demo-service","output_guardrails":false,"pii_redaction":false,"prompt_injection_filter":false,"rate_limiting":false,"role_based_access":false,"tool_sandboxing":false}
